@@ -1,0 +1,125 @@
+{
+ "_megjegyzes": "Minden új oldalnál ezt töltsd ki, aztán: python3 eszkozok/beallit.py. Üres mező = a jogi oldalon narancs [kitöltendő] jelölés, és az élesítő szkript megáll.",
+ "nev": "Shine Mongol Bistro",
+ "rovid": "shine",
+ "cim": "9400 Sopron, Várkerület 79.",
+ "schema_tipus": "Restaurant",
+ "_schema_megjegyzes": "Google-nek: CafeOrCoffeeShop, Restaurant, BarOrPub, Winery, Bakery, LocalBusiness, HealthClub, Store...",
+ "koordinata": [
+  47.6833115,
+  16.5920806
+ ],
+ "arkategoria": "$",
+ "profilok": [
+  "https://www.facebook.com/profile.php?id=61592812523459",
+  "https://www.instagram.com/shine_mongol_bistro/"
+ ],
+ "megosztas_kep": "img/megosztas.jpg",
+ "szin": "#15110e",
+ "telefon": "+36 99 261 793",
+ "email_publikus": "info@shineat-mb.com",
+ "netlify": "https://shine-sopron.netlify.app",
+ "domain": "",
+ "nyelvek": [
+  "hu",
+  "de",
+  "en"
+ ],
+ "uzemelteto": {
+  "nev": "",
+  "tipus": "egyeni",
+  "szekhely": "",
+  "nyilv": "",
+  "adoszam": "",
+  "email": ""
+ },
+ "funkciok": {
+  "telefonos_foglalas": true,
+  "email_kapcsolat": true,
+  "urlap": true,
+  "terkep_kattintasra": true,
+  "google_tablazat_menu": false,
+  "decap_cms": false,
+  "analitika": false,
+  "beagyazas_kattintasra": false
+ },
+ "kulso_linkek": [
+  "Google Térkép",
+  "Facebook",
+  "Instagram",
+  "foodora"
+ ],
+ "fotok": {
+  "hu": "Az ételfotók a hely saját képei. A tájképek az Unsplash szabad licencű fotói (Kaitlin 99, Patrick Rosenberger, Altai Baatarkhuu).",
+  "de": "Die Speisefotos sind eigene Bilder des Lokals. Die Landschaftsfotos stammen von Unsplash (freie Lizenz; Kaitlin 99, Patrick Rosenberger, Altai Baatarkhuu).",
+  "en": "The food photos are the venue’s own pictures. The landscape photos are from Unsplash (free licence; Kaitlin 99, Patrick Rosenberger, Altai Baatarkhuu)."
+ },
+ "foglalas_megorzes": {
+  "hu": "a foglalás napját követő 30 napig",
+  "de": "bis 30 Tage nach dem Tag der Reservierung",
+  "en": "until 30 days after the day of the booking"
+ },
+ "hatalyos": [
+  "2026. december 11.",
+  "11. Dezember 2026",
+  "11 December 2026"
+ ],
+ "nyitvatartas": [
+  [
+   "11:00",
+   "20:00"
+  ],
+  [
+   "",
+   ""
+  ],
+  [
+   "11:00",
+   "20:00"
+  ],
+  [
+   "11:00",
+   "20:00"
+  ],
+  [
+   "11:00",
+   "20:00"
+  ],
+  [
+   "11:00",
+   "21:00"
+  ],
+  [
+   "11:00",
+   "21:00"
+  ]
+ ],
+ "kivetelek": {},
+ "_kivetelek_megjegyzes": "ünnepnapok és rendkívüli nyitvatartás: dátum -> [nyit, zár]; üres = zárva",
+ "_nyitvatartas_megjegyzes": "vasárnap az első (JS getDay szerint), üres = zárva; éjfél után zárás: 25:30",
+ "intro": {
+  "be": false,
+  "sor1": "Sopron, Fő tér 1.",
+  "felirat": [
+   "– Ide mindig visszajövünk.",
+   "– Hierher kommen wir immer zurück.",
+   "– We always come back here."
+  ]
+ },
+ "tablazat_csv": "",
+ "keszito": {
+  "szoveg": [
+   "Weboldal: kettő",
+   "Website: kettő",
+   "Website: kettő"
+  ],
+  "url": ""
+ },
+ "_keszito_megjegyzes": "lábléc-hivatkozás a stúdióra; üres url = nem jelenik meg",
+ "kod_kivetel": {
+  "betu-ou": "A Mongol betű (Noto Sans Mongolian részhalmaz) csak a függőleges mongol írású szavakhoz kell (U+1800–18AF); magyar szöveg sosem ezzel a betűvel jelenik meg."
+ },
+ "ai_kivetel": {
+  "cream-palette": "A háttér a mongol jurta (ger) nemezének színe, a koncepció része; a sötét fotós szakaszok váltják."
+ }
+}
